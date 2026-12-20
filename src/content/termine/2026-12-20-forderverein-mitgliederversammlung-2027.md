@@ -1,5 +1,5 @@
 ---
-titel: Mitgliederversammlung 2027
+titel: FV-Mitgliederversammlung 2027
 datum: 2027-01-16
 endDatum: 2027-01-16
 zeit: 15:00
